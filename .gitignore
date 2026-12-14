@@ -35,6 +35,7 @@ preview-*.html
 
 # Local development files
 CLAUDE.md
+migration/
 .superpowers/
 docs/superpowers/
 .claude/
